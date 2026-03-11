@@ -1,3 +1,4 @@
+##
 # UC-0A — Complaint Classifier
 
 **Core failure modes:** Taxonomy drift · Severity blindness · Missing justification · Hallucinated sub-categories · False confidence on ambiguity
